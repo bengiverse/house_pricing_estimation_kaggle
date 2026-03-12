@@ -1,22 +1,8 @@
-# 🏠 House Prices — Kaggle Competition
+# 🏠 House Prices — Kaggle Competition # Rank 170 as of 12.03.26
 
 Predicting residential home sale prices using the [Ames Housing Dataset](https://www.kaggle.com/competitions/home-data-for-ml-course).
 
 **Best Public Leaderboard Score: 13,660.45 (MAE)**
-
----
-
-## 📁 Repository Structure
-
-```
-house-pricing-kaggle/
-├── house_pricing_final_submission.ipynb   # Full EDA + modelling notebook
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
----
 
 ## 🧠 Approach
 
@@ -54,11 +40,6 @@ cd house-pricing-kaggle
 ```bash
 pip install -r requirements.txt
 ```
-
-### 3. Run on Kaggle
-Upload the notebook to [Kaggle](https://www.kaggle.com) and connect the **Home Data for ML Course** dataset. The data paths are already set to `/kaggle/input/home-data-for-ml-course/`.
-
----
 
 ## 🔮 Future Improvements
 
